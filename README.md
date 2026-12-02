@@ -1,0 +1,2 @@
+# Power-BI-Sales-Dashboard
+Interactive Power BI dashboard for sales analysis and business insights.
